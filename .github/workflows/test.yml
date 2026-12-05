@@ -29,7 +29,7 @@ jobs:
 
       # activate-environment puts the venv's Python 3.14 first on PATH, so scripts/assess's
       # python3 is 3.14 and not the runner's own.
-      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           python-version: "3.14"
           enable-cache: true
@@ -38,7 +38,7 @@ jobs:
       # --locked fails if uv.lock is stale rather than silently re-resolving.
       - run: uv sync --locked
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           cache: npm
